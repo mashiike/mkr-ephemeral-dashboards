@@ -1,0 +1,23 @@
+{
+  "name": "ephemeral-dashboard-poc",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.333",
+    "@mackerel/mcp-server": "0.11.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  },
+  "description": "PoC: build an Ephemeral Dashboard on Mackerel for each alert with Claude Agent SDK",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "server": "node src/server.ts",
+    "bench": "node src/bench.ts",
+    "typecheck": "tsc -p ."
+  }
+}

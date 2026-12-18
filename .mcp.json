@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mackerel": {
+      "command": "npx",
+      "args": ["-y", "@mackerel/mcp-server@0.11.1"],
+      "env": {
+        "MACKEREL_APIKEY": "${MACKEREL_APIKEY}"
+      }
+    }
+  }
+}
